@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    
+<main class="app">
+
+  <header class="topbar">
+    <div class="brand">ORBITAL / 01</div>
+    <div class="status">
+      <span class="status-dot"></span>
+      <span id="statusText">STANDBY</span>
+    </div>
+  </header>
+
+  <section class="stage">
+
+    <div class="orbit orbit-outer"></div>
+    <div class="orbit orbit-inner"></div>
+
+    <div class="core">
+      <div class="core-inner"></div>
+    </div>
+
+    <div class="node node-one"></div>
+    <div class="node node-two"></div>
+    <div class="node node-three"></div>
+
+    <div class="stage-copy">
+      <p class="eyebrow">SYSTEM INITIALIZATION</p>
+      <h1 class="headline">
+        Signal <span>acquired.</span>
+      </h1>
+      <p class="description">
+        Establishing connection with the orbital network.
+      </p>
+    </div>
+
+    <div class="readout">
+      <span>SEQUENCE PROGRESS</span>
+      <strong id="progressText">0%</strong>
+    </div>
+
+  </section>
+
+  <section class="control-panel">
+
+    <div class="transport">
+      <button id="playBtn">Play</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resumeBtn">Resume</button>
+      <button id="reverseBtn">Reverse</button>
+      <button id="restartBtn">Restart</button>
+    </div>
+
+    <div class="scrubber">
+      <label for="progressSlider">TIMELINE</label>
+      <input
+        type="range"
+        id="progressSlider"
+        min="0"
+        max="1"
+        step="0.001"
+        value="0"
+      />
+    </div>
+
+    <div class="secondary-controls">
+      <button id="syncBtn">Jump to Sync</button>
+      <button data-speed="0.5">0.5×</button>
+      <button data-speed="1">1×</button>
+      <button data-speed="2">2×</button>
+    </div>
+
+    <div class="event-panel">
+      <p>EVENT LOG</p>
+      <ul id="eventLog">
+        <li>System standing by...</li>
+      </ul>
+    </div>
+
+  </section>
+
+</main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
